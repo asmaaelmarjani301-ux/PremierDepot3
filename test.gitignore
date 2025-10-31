@@ -1,0 +1,16 @@
+# Ignorer les fichiers objets (compilation)
+*.o
+
+# Ignorer les exécutables
+*.exe
+
+# Ignorer les fichiers temporaires
+*.tmp
+*.temp
+*~
+
+# Ignorer les fichiers Python compilés
+*.pyc
+__pycache__/
+
+# Ignorer d'autres fichiers spécifiques si nécessaire
